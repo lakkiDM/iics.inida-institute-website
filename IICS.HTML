@@ -1,0 +1,782 @@
+<html>
+<head>
+<style>
+body{
+	margin:0%;
+}
+ul {
+    list-style-type: none;
+    background-color: #F6F6F6;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    display: inline-block;
+    padding: 20px;
+    position: relative;
+}
+
+ul li:hover {
+    background-color:#00B16A;
+    color: white;
+}
+
+.drop {
+    display: none;
+    position: absolute;
+    margin-top: 20px;
+    margin-left: -10px;
+    background-color: gray;
+
+}
+
+ul li:hover .drop {
+    display: block;
+	
+}
+
+.drop ul li {
+    display: block;
+    padding: 15px;
+    width: 120px;	
+	font-size:17px;
+}
+.header
+{
+	margin:0px;
+
+
+}
+.number
+{
+	display:flex;
+	background-color:252525;
+	color:white;
+	padding:17px;
+}
+#h1
+{
+	margin-left:30px;
+	margin-right:30px;
+}
+#h2
+{
+	margin-left:30px;
+	margin-right:30px;
+}
+#h3
+{
+	margin-left:30px;
+	margin-right:30px;
+}
+#h4
+{
+	margin-left:48%;
+	margin-top:30px;
+	
+}
+#h5
+{
+	margin-left:50px;
+	margin-top:30px;
+	
+	
+}
+
+#logo
+{
+	margin-left:50px;
+	margin-right:30px;
+	margin-top:30px;
+	
+}	
+.row2
+{
+	display:flex;
+}
+.image
+{
+	marign-right:10px;
+	margin-right:10px;
+	margin-down:10px;
+}
+.i1
+{
+	color:#2E68B0;
+	font-size:30px;
+}
+#q1
+{
+	margin:0%;
+	padding-left:0%;
+	
+}
+.i2
+{
+	color:#959595;
+}
+.i3
+{
+	font-size:30px;
+
+}
+#i4
+{
+	color:#2E68B0;
+	font-size:60px;
+}
+#m1
+{
+	display:flex;
+
+}
+.sm{
+border-radius:20px;
+width:300px;
+height:300px;
+margin:20px
+}
+.sm1
+{
+	display:flex;
+	margin-left:13.8%;
+	
+}
+#sm3
+{
+	maring-right:2px;
+}
+#sm5
+{
+	margin-right:8%;
+	margin-left:2%;
+}
+.bl
+{
+	background-color:#2E68B0;
+padding-bottom:6%;
+
+}
+#bl1
+{
+	color:white;
+	font-size:70px;
+	padding-top:4%;
+	
+}
+#bl2
+{
+	color:white;
+	font-size:20px;
+	margin-top:-4%;
+}
+.bll3
+{
+	display:flex;
+margin-left:5%;
+}
+.bl4
+{
+	margin:1%;
+}
+.event
+{
+	display:flex;
+}
+#pride
+{
+	
+	display:flex;
+
+}
+.prideleft
+{
+	padding:8%;
+}
+.prideright
+{
+	padding:4%;
+	margin:20px;
+}
+.a1
+{
+	font-size:40px;
+}
+#sn
+{
+ font-size:80px;
+color:#2E68B0;
+margin-top:-16%;
+}
+#ipl
+{
+	display:flex;
+	border-radius:50%;
+
+	
+
+}
+.ipl1{
+	margin:20px;
+	padding:3px;
+	
+}
+.a11 
+{
+	border-radius:50px;
+	
+}
+.dis
+{
+	padding:20px;
+}
+.i111
+{
+	color:#2E68B0;
+	font-size:60px;
+}
+.student
+{
+	display:flex;	
+	margin:40px;
+	padding:40px;
+	
+
+}
+.i1111
+{
+	color:#2E68B0;
+	font-size:40px;
+}
+.o11
+{
+	display:flex;
+	
+margin:40px;
+}
+.o112
+{
+	padding:10px;
+	border-radius:30px;
+}
+.nila
+{
+	color:#2E68B0;
+
+}
+.face
+{
+	display:flex;
+}
+.media
+{
+	display:flex;
+
+
+}
+.follow
+{
+	margin:160px;
+
+}
+#foll
+{
+	font-size:40px;
+}
+#no
+{
+	padding:10px;
+}
+#mail
+{
+	font-size:30px;
+
+
+}
+#test
+{
+	background-color:#467FF7;
+	color:white;
+	font-size:50px;
+}
+.f
+{
+	display:flex;
+	background-color:#222222;
+	color:white;
+	width:100%;
+	height:400px;
+}
+.white
+{
+	color:white;
+	margin-left:20px;
+	margin-right:120px;
+	line-height:30px;
+}
+#child{
+	height:330px;
+	width:230px;}
+
+.middle
+{
+	color:white;
+	margin-right:120px;
+	line-height:30px;
+}
+
+.last
+{
+	color:white;
+	margin-left:10px;
+	margin-right:120px;
+	line-height:30px;
+}
+#pp
+{
+	display:flex;
+	margin-top:-80px;
+	
+}
+.qw21
+{
+	margin-top:-30px;
+}
+#ra
+{
+	display:flex;
+	margin:80px;
+}
+.lk
+{
+	color:#2E68B0;
+	font-size:50px;
+	
+}
+.co
+{
+	color:#a5a2a2;
+	line-height:34px;
+	
+}
+#pic
+{
+	border-radius:30px;
+}
+.call
+{
+	display:flex;
+	height:25px;
+	margin-left:100px;
+	margin-top:20px;
+}
+#cc2{
+	margin-right:50px;
+	margin-left:0px;}
+#cc3{
+	margin-top:30px;
+	text-align:right;
+	margin-left:600px;}
+
+#cc4{
+	margin-top:30px;
+	text-align:right;
+	margin-right:60px;
+	margin-left:60px;}
+.nav
+{
+	margin-top:100px;
+	
+	
+
+}
+.nav1
+{
+ margin-left:200px;
+ margin-right:200px;
+	
+}
+.nav1 ul li
+{
+	padding:px;
+
+}
+.a2
+{	color:#a09f9f;
+	line-height:34px;
+}
+.our{
+	color:#a09f9f;
+	line-height:34px;
+	margin-top:-70px;
+	margin-bottom:-70px;
+
+}
+</style>
+</head>
+<body>
+<div class=header>
+	<div class="number">
+		<div id="h1">+91-9540299944 , +91-9355930930</div>
+		<div id="h2"><b>iicscomputereducation@gmail.com</b></div>
+		<div id="h3">Opening: 7:30am - 6:30pm</div>
+	</div>
+	<div class="call">
+`		<div><img src="logo.webp"id="cc2"></div>
+		<div id="cc3"><b>Call Now<br></b>(+91) 9540 299 944</div>
+		<div id="cc4"><b>Total Branches<br></b>12 Branches</div>
+	</div>
+	<div class="nav1"><ul class="nav">
+    <li >Home</li>
+    <li>About us</li>
+    <li>Course
+        <div class="drop">
+            <ul>
+                <li>Software</li>
+                <li>Hardware</li>
+                <li>Multimedia</li>
+                <li>E-accounting</li>
+            </ul>
+        </div>
+    </li>
+    <li>Advance course
+	<div class="drop">
+            <ul>
+                <li>digital marketing</li>
+                <li>data science</li>
+                <li>data analytics</li>
+                <li>sort-term course</li>
+		<li>corporate course</li>
+		<li>Govt.training course</li>
+            </ul>
+        </div>
+</li>
+	<li>Acadmics
+		<div class="drop">
+			<ul>
+				<li>placement
+
+			</ul>
+		</div>
+	</li>
+	<li>Gallery</li>
+	<li>Blogs</li>
+	<li>Login
+<div class="drop">
+			<ul>
+				<li>student login</li>
+				<li>branch login</li>
+				<li>admin login</li>
+				<li>branch staff login</li>
+
+			</ul>
+		</div>
+
+
+
+	</li>
+</ul>
+</div>
+	
+
+
+</div>
+
+<div class="center">
+		<center><img src="i1.png" height="85%" width="100%" id="q1" >	</center>
+		<center><div class="i1"><u><h1>OUR COURSES</h1></u></div></center>
+		
+		<center><div><p class="i2">“Empower your future with our engaging, innovative, and skill-focused learning 						programs."</p></div></center>
+	<center>	
+		<div class="image">
+			<div><img src="i2.webp" height:"100%" weight="100%">
+			<img src="i3.webp"height:"100%" weight="100%"></div>
+			<div><img src="i4.webp"height:"100%" weight="100%">
+			<img src="i5.webp"height:"100%" weight="100%"></div>
+			<div><img src="i6.webp"height:"100%" weight="100%">
+			<img src="i7.webp"height:"100%" weight="100%"></div>
+			
+		</div>
+	</center>
+	
+	<center><p class="i3"><u>Revolutionize your Marketing Skills and Transform Your Career</u>
+		</p></center>
+
+	<center><p class="i3"><u>Learn at your own pace, Anytime and Anywhere</u>
+
+		</p></center>
+	<center><img src="p1.webp" height="65%" width:"50%"></center>
+	<center><div id="i4"><u><b>Achievements</b></u></div></center>
+	<center><p class="i2">“You Educate a man, You Educate a man. You Educate a woman, You Educate 					ageneration.”</p></center>
+	
+	<div id="m1">
+		<div class="n1"><img src="e1.webp" class="sm" style="margin-left:180px;"></div>
+		
+		<div class="n1"><img src="e2.webp" class="sm"></div>
+		
+		<div class="n1"><img src="e3.webp"  class="sm"></div>
+	</div>
+	
+	<div class="sm1">
+		<div id="sm3"><b>Awarded As Best Placement Institute in North India</b>
+			<div>Receiving award for Best Placement Institute in North India from honourable HRD minister of 				state Dr. Ram Shankar Katheria.</div>
+		</div>
+
+		<div id="sm4"><b>Awarded As Best Skill Development Institute in North India</b>
+			<div>Receiving award for Best Skill Development Institute in North India from honourable HRD 					minister of state Dr. Ram Shankar Katheria.</div>
+		</div>
+		
+		<div class="sm5"><b>Awarded As Best Computer Education in Delhi-NCR</b>
+			<div>Receiving Award For “BEST COMPUTER EDUCATION IN DELHI-NCR” From Honorable Union Minister of 			Communications and Information Technology & Minister
+		</div>
+
+
+	</div>
+
+
+
+	</div>
+
+		<div class="bl"><center>
+			<h1 id="bl1">Our Affiliations</h1>
+			<p id="bl2">Driving technology for leading brands</p><center>
+			<div class="bll3">
+				<div class="bl4"><img src="o1.webp" height="160px"></div>
+				<div class="bl4"><img src="o2.webp" height="160px"></div>
+				<div class="bl4"><img src="o3.webp" height="160px"></div>
+				<div class="bl4"><img src="o4.webp" height="160px"></div>
+			</div>
+			<img src="o5.webp" height="150px"></div>
+
+		</div>	
+<div id="ra">
+
+	<div>
+		<div class="lk"><b><u>Pride of India Event</b></u></div>
+
+		<div class="co">IICS Computer Education Receives “Most Trusted Brand” Award from Arjun Kapoor. IICS Computer Education has added another feather 			to its cap by being honored with the prestigious “Most Trusted Brand” award. The award was presented by Bollywood star Arjun 		Kapoor at a glittering ceremony attended by industry leaders, educators, and technology enthusiasts.</div>
+	<div class="co">This recognition reflects the institution’s unwavering commitment to delivering quality computer education and empowering students with 	the skills needed to thrive in a digital world. Over the years, IICS has built a reputation for excellence through its innovative teaching 	methods, state-of-the-art infrastructure, and a dedicated focus on student success.</div>
+
+
+
+	 </div>
+
+	
+
+
+
+
+
+
+
+
+
+
+
+	<div><img src="ooo.webp" height="500px" width="600px" id="pic">	</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+<div id="pride">
+
+	<div class="prideleft"><img src="o7.webp" height="70%"; width="120%";></div>
+	<div class="prideright">
+		<div class="a1"><b>IICS Computer Education Wins Bharat Pride Award 2024</b></div>
+		<div class="a2">IICS Computer Education has been honored with the prestigious Bharat Pride Award 2024! 		This award is a 			testament to our unwavering commitment to excellence in computer education and skill 				development.</div>
+		<div class="a2">Receiving this recognition highlights our dedication to empowering students with 			industry-			relevant knowledge, cutting-edge technology, and exceptional training that prepares them 			for successful 				careers in the 	IT sector.</div>
+		<div class="a1"><b>IICS COMPUTER EDUCATION</b></div>
+
+
+
+	
+
+
+	</div>
+</div>
+
+
+
+</div><br><br>
+
+
+
+
+
+<div id="sn"><center><u>Events</u></center></div>
+
+<div id="ipl">
+	<div class="ipl1"><img src="o8.webp" height="300px" width="400px" class="a11">
+	<div class="dis"><center>IICS IPL SEASON 5</center></div></div>
+	<div class="ipl1"><img src="o9.webp" height="300px" width="400px" class="a11">
+	<div class="dis"><center>STUDENT'S SEMINAR</center></div></div>
+	<div class="ipl1"><img src="o10.webp" height="300px" width="400px" class="a11">
+	<div class="dis"><center>CERTIFICATE DISTRIBUTION</center></div></div>
+</div>
+
+	<h1 class="i111"><u><center>Testimonials from our students​</center></u></h1>
+
+<div class="student">
+	<div class="our"><p>"IICS Computer Education provides outstanding training, professional instructors, and 			practical experience. A great platform for anyone looking to excel in computer education!"</p></div>
+
+	<div class="our"><p>"With expert guidance and a well-structured curriculum, IICS helps students gain confidence 		in their technical skills. Highly recommended for beginners and professionals alike!"
+	</p></div>
+	
+	<div class="our"><p>"The supportive instructors and comprehensive materials at IICS made my learning journey 			smooth and enjoyable. I couldn’t have asked for a better experience!"
+	</p></div>
+	
+</div>
+
+	<div class="i1111"><u><h1><center>Our Blogs</center></h1></u></div>
+	
+<div class="o11">
+	<div class="o112"><img src="o11.webp" height="300px" width="400px">
+		<b><div class="nila">Your Design Looks Attractive—But Why Is the Client Still Not Satisfied?</b></div></div>
+	<div class="o112"><img src="o12.webp" height="300px" width="400px">
+		<b><div class="nila">Your SEO Certificate Says You’re Qualified—But Can You Solve a Real Ranking Problem?</b></div></div>
+	<div class="o112"><img src="o13.webp" height="300px" width="400px">
+		<b><div class="nila">You Can Run a Data Science Model—But Can You Explain Why Its Prediction Is Wrong?</b></div></div>
+
+
+</div>
+
+<div class="o11">
+	<div class="o112"><img src="100.webp" height="300px" width="400px">
+		<b><div class="nila">Too Many Digital Marketing Courses Promise Career Growth—What Should You Actually Compare?
+</b></div></div>
+	<div class="o112"><img src="o15.webp" height="300px" width="400px">
+		<b><div class="nila">Your SEO Certificate Says You’re Qualified—But Can You Solve a Real Ranking Problem?
+</b></div></div>
+	<div class="o112"><img src="o16.webp" height="300px" width="400px">
+		<b><div class="nila">The Customer Journey Break: Where Do Potential Buyers Disappear Before Conversion?
+</b></div></div>
+
+
+</div>
+
+<div class="media">
+	<div class="follow">
+		<div id="foll">follow us</div>
+		<div class="face">	
+			<div><img src="f1.jfif" height="50px" width="50px"></div>
+			<div><img src="f2.jfif" height="50px" width="50px"></div>
+			<div><img src="f3.png" height="50px" width="50px"></div>
+			<div><img src="f4.jfif" height="50px" width="50px"></div>
+			<div><img src="f5.png" height="50px" width="50px"></div>
+		</div>
+	
+		<div id="no"><b>+91 9540299944  +91 9355930930</b></div>
+		<div id="mail"><b>iicscomputereducation@gmail.com</b></div>
+
+
+
+	</div>
+
+	<div>
+		<img src="map.webp" height="100%" width="100%">
+
+	</div>
+
+
+
+</div>
+	
+<h1 id="test"><center>Take The 10 Minutes Scholarship Test</center></h1></div >
+
+
+
+
+</div>
+
+
+
+
+
+<div class="f">
+	<div class="white">
+		<div><h2>Advance Courses<h2></div>
+		<div>NIELT</div>
+		<div>POWER BI</div>
+		<div>PHYTHON TRAINING</div>
+		<div>MEGENTO TRAINING</div>
+		<div>MY SQL CERTIFICATION</div>
+
+
+
+
+	</div>
+	
+	<div class="middle">
+	<div><h2>Corporate Courses</h2></div>
+	<div>joomla training</div>
+	<div>wordpress training</div>
+	<div>php training</div>
+	<div>java training</div>
+	</div>
+
+	<div class="last">
+	<div><h2>CONTACT INFO</h2></div>
+	<div>IICS COMPUTER EDUCATION</div>
+	<div>E-360, Second Floor, Nirman Vihar,<br> Main Vikas Marg, Near <br>Metro Station Gate No.-03 <br>Delhi-110092</div>
+	<div>iicscomputereducation@gmail.com</div>
+	<div>+91-9540299944</div>
+	</div>
+	<div>
+	<img src="ni.webp" id="child" >
+	</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
